@@ -1,0 +1,25 @@
+<p>FORMULARIO PRODUCTO</p>
+
+<form (ngSubmit)="guardar()">
+    <input [(ngModel)]="nombre"     name="nombre"       placeholder="Nombre producto">
+    <input [(ngModel)]="categoria"  name="categoria"   placeholder="Escriba su categoria">
+    <input [(ngModel)]="precio"     name="precio"      placeholder="Escriba su precio ">
+    <input [(ngModel)]="cantidad"   name="cantidad"     placeholder=" cantidad">
+    <button type="submit">Guardar</button>
+    <button (click)="cancelar()">Cancelar</button>
+</form>
+<table>
+    <tr>
+        <th>Nombre</th>
+        <th>Categoria</th>
+        <th>Precio</th>
+        <th>Cantidad</th>
+    </tr>
+
+    <tr *ngFor="let i of prodlist">
+        <td>{{i.nombre}}</td>
+        <td>{{i.categoria}}</td>
+        <td>{{i.precio}}</td>
+        <td>{{i.cantidad}}</td>
+    </tr>
+</table>
