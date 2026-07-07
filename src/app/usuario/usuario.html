@@ -1,7 +1,7 @@
 <h1>FORMULARIO USUARIOS</h1>
 
 <form (ngSubmit)="guardar()">
-    <input [(ngModel)]="nombre"     name="nombre"       placeholder="Escriba su Nombre">
+    <input [(ngModel)]="nombre1"     name="nombre1"       placeholder="Escriba su Nombre">
     <input [(ngModel)]="apellido"   name="apellido"    placeholder="Escriba su apellido">
     <input [(ngModel)]="correo"     name="correo"        placeholder="Escriba su Correo ">
     <input [(ngModel)]="telefono"   name="telefono"     placeholder="Escriba Telefono">
@@ -17,7 +17,7 @@
     </tr>
 
     <tr *ngFor="let i of listuser">
-        <td>{{i.nombre}}</td>
+        <td>{{i.nombre1}}</td>
         <td>{{i.apellido}}</td>
         <td>{{i.correo}}</td>
         <td>{{i.telefono}}</td>

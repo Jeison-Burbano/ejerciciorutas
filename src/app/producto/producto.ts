@@ -9,7 +9,7 @@ import { FormsModule } from '@angular/forms';
   styleUrl: './producto.css',
 })
 export class Producto {
-  nombre: string='';
+  nombre2: string='';
   categoria: string='';
   precio: number | null = null;
   cantidad: number | null = null;
@@ -25,7 +25,7 @@ export class Producto {
 
 guardar(){
   const nuevoproducto={
-    nombre:this.nombre,
+    nombre2:this.nombre2,
     categoria:this.categoria,
     precio:this.precio,
     cantidad:this.cantidad
@@ -36,7 +36,7 @@ guardar(){
   localStorage.setItem("productos", JSON.stringify(this.prodlist))
 }
 cancelar(){
-  this.nombre="";
+  this.nombre2="";
   this.categoria="";
   this.precio = null ;
   this.cantidad=null ;

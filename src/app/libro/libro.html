@@ -1,1 +1,25 @@
-<p>libro works!</p>
+<h1>FORMULARIO USUARIOS</h1>
+
+<form (ngSubmit)="guardar()">
+    <input [(ngModel)]="titulo"     name="titulo"       placeholder="Escriba su titulo">
+    <input [(ngModel)]="autor"      name="autor"        placeholder="Escriba su autor">
+    <input [(ngModel)]="anio"        name="anio"          placeholder="Escriba su año ">
+    <input [(ngModel)]="editorial"  name="editorial"   placeholder="Escriba editorial">
+    <button type="submit">Guardar</button>
+    <button (click)="cancelar()">Cancelar</button>
+</form>
+<table>
+    <tr>
+        <th>Titulo</th>
+        <th>Autor</th>
+        <th>Año</th>
+        <th>Editorial</th>
+    </tr>
+
+    <tr *ngFor="let i of listalib">
+        <td>{{i.titulo}}</td>
+        <td>{{i.autor}}</td>
+        <td>{{i.anio}}</td>
+        <td>{{i.editorial}}</td>
+    </tr>
+</table>

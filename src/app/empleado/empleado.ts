@@ -9,7 +9,7 @@ import { FormsModule } from '@angular/forms';
   styleUrl: './empleado.css',
 })
 export class Empleado {
-  nombre: string='';
+  nombre3: string='';
   documento: string='';
   cargo: string='';
   salario: number | null = null;
@@ -25,7 +25,7 @@ export class Empleado {
 
 guardar(){
   const nuevouser={
-    nombre:this.nombre,
+    nombre3:this.nombre3,
     documento:this.documento,
     cargo:this.cargo,
     salario:this.salario
@@ -36,7 +36,7 @@ guardar(){
   localStorage.setItem("users", JSON.stringify(this.listemple))
 }
 cancelar(){
-  this.nombre="";
+  this.nombre3="";
   this.documento="";
   this.cargo = "" ;
   this.salario=null ;

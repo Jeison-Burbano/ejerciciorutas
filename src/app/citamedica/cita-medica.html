@@ -1,1 +1,29 @@
 <p>cita-medica works!</p>
+<h1>FORMULARIO USUARIOS</h1>
+
+<form (ngSubmit)="guardar()">
+    <input [(ngModel)]="paciente"       name="paciente"         placeholder="Escriba  Nombre">
+    <input [(ngModel)]="documento2"     name="documento2"       placeholder="Escriba su Documento">
+    <input [(ngModel)]="fecha"          name="fecha"            placeholder="Escriba fecha ">
+    <input [(ngModel)]="hora"           name="hora"             placeholder="Escriba la hora">
+    <input [(ngModel)]="especialidad"   name="especialidad"     placeholder="Escriba la Especialidad">
+    <button type="submit">Guardar</button>
+    <button (click)="cancelar()">Cancelar</button>
+</form>
+<table>
+    <tr>
+        <th>Paciente</th>
+        <th>Documento</th>
+        <th>Fecha</th>
+        <th>Hora</th>
+        <th>Especialidad</th>
+    </tr>
+
+    <tr *ngFor="let i of listmedi">
+        <td>{{i.paciente}}</td>
+        <td>{{i.documento2}}</td>
+        <td>{{i.fecha}}</td>
+        <td>{{i.hora}}</td>
+        <td>{{i.especialidad}}</td>
+    </tr>
+</table>

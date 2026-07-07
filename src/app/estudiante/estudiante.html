@@ -1,1 +1,25 @@
-<p>estudiante works!</p>
+<h1>FORMULARIO USUARIOS</h1>
+
+<form (ngSubmit)="guardar()">
+    <input [(ngModel)]="nombre"     name="nombre"       placeholder="Escriba su Nombre">
+    <input [(ngModel)]="edad"       name="edad"         placeholder="Escriba su edad">
+    <input [(ngModel)]="programa"   name="programa"     placeholder="Escriba su programa ">
+    <input [(ngModel)]="semestre"   name="semestre"     placeholder="Escriba su semestre">
+    <button type="submit">Guardar</button>
+    <button (click)="cancelar()">Cancelar</button>
+</form>
+<table>
+    <tr>
+        <th>Nombre</th>
+        <th>edad</th>
+        <th>programa</th>
+        <th>semestre</th>
+    </tr>
+
+    <tr *ngFor="let i of listest">
+        <td>{{i.nombre}}</td>
+        <td>{{i.edad}}</td>
+        <td>{{programa}}</td>
+        <td>{{i.semestre}}</td>
+    </tr>
+</table>

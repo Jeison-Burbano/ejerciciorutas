@@ -1,1 +1,25 @@
-<p>mascota works!</p>
+<h1>FORMULARIO USUARIOS</h1>
+
+<form (ngSubmit)="guardar()">
+    <input [(ngModel)]="mascota"     name="mascota"       placeholder="Nombre de su de mascota">
+    <input [(ngModel)]="raza"   name="raza"    placeholder="Escriba su raza">
+    <input [(ngModel)]="edad2"     name="edad2"        placeholder="Escriba su Correo ">
+    <input [(ngModel)]="dueño"   name="dueño"     placeholder="Nombre del dueño">
+    <button type="submit">Guardar</button>
+    <button (click)="cancelar()">Cancelar</button>
+</form>
+<table>
+    <tr>
+        <th>Mascota</th>
+        <th>raza</th>
+        <th>Edad</th>
+        <th>Telefono</th>
+    </tr>
+
+    <tr *ngFor="let i of listmascot">
+        <td>{{i.nombre1}}</td>
+        <td>{{i.raza}}</td>
+        <td>{{i.edad2}}</td>
+        <td>{{i.dueño}}</td>
+    </tr>
+</table>

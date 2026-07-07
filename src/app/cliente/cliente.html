@@ -1,1 +1,25 @@
-<p>cliente works!</p>
+<h1>FORMULARIO USUARIOS</h1>
+
+<form (ngSubmit)="guardar()">
+    <input [(ngModel)]="nombre4"     name="nombre4"     placeholder="Escriba su Nombre">
+    <input [(ngModel)]="cedula"      name="cedula"      placeholder="Escriba su cedula">
+    <input [(ngModel)]="direccion"   name="direccion"   placeholder="Escriba su direccion ">
+    <input [(ngModel)]="telefono2"   name="telefono2"   placeholder="Escriba su telefono">
+    <button type="submit">Guardar</button>
+    <button (click)="cancelar()">Cancelar</button>
+</form>
+<table>
+    <tr>
+        <th>Nombre</th>
+        <th>Cedula</th>
+        <th>Direccion</th>
+        <th>Telefono</th>
+    </tr>
+
+    <tr *ngFor="let i of listclient">
+        <td>{{i.nombre4}}</td>
+        <td>{{i.cedula}}</td>
+        <td>{{i.direccion}}</td>
+        <td>{{i.telefono2}}</td>
+    </tr>
+</table>
